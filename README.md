@@ -20,8 +20,14 @@ Outils pratiques et ressources pour le matériel et l’électronique.
 - `scripts/` : squelette utilitaire (Utilitaires)
 - `assets/` : emplacement de ressources (Autre)
 
-## Statut
-🚧 Squelette prévu — fonctionnalités non implémentées. Synchronisé avec GITHUB_PROJECTS_SYNC.md.
+## État
+L’inventaire et le suivi de composants ne sont pas implémentés. Le dépôt
+propose un guide de découverte de KiCad et une fiche de revue; aucun circuit
+prêt à fabriquer n’est inclus.
+
+## Guide pratique
+- [Découvrir le flux de conception KiCad](TUTORIEL.md)
+- [Fiche de revue de CAO](docs/fiche-revue-cao.md)
 
 ## Classement et suivi
 
